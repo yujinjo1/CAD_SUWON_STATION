@@ -1,0 +1,17 @@
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.csproj.AssemblyReference.cache
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.GeneratedMSBuildEditorConfig.editorconfig
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.AssemblyInfoInputs.cache
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.AssemblyInfo.cs
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.csproj.CoreCompileInputs.cache
+D:\DxfEditor\bin\Debug\net9.0\DxfEditor.exe
+D:\DxfEditor\bin\Debug\net9.0\DxfEditor.deps.json
+D:\DxfEditor\bin\Debug\net9.0\DxfEditor.runtimeconfig.json
+D:\DxfEditor\bin\Debug\net9.0\DxfEditor.dll
+D:\DxfEditor\bin\Debug\net9.0\DxfEditor.pdb
+D:\DxfEditor\bin\Debug\net9.0\netDxf.dll
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.csproj.Up2Date
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.dll
+D:\DxfEditor\obj\Debug\net9.0\refint\DxfEditor.dll
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.pdb
+D:\DxfEditor\obj\Debug\net9.0\DxfEditor.genruntimeconfig.cache
+D:\DxfEditor\obj\Debug\net9.0\ref\DxfEditor.dll

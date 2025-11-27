@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ikppBokMN9Q=",
+  "success": true,
+  "projectFilePath": "D:\\DxfEditor\\DxfEditor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KU\\.nuget\\packages\\netdxf\\2023.11.10\\netdxf.2023.11.10.nupkg.sha512"
+  ],
+  "logs": []
+}

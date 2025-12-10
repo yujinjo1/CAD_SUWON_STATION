@@ -811,4 +811,23 @@ def main():
 
     # --- 엘레베이터 입구 표시: POINT (노란색) ---
     for ex, ey in elevator_entrance_points:
-        msp.add_point((ex, ey, 0.0), dxfattribs={"layer": "ELEVATOR_MARKS", 
+        msp.add_point((ex, ey, 0.0), dxfattribs={"layer": "ELEVATOR_MARKS", "color": 2})
+
+    # --- 엘레베이터 사각형 표시: LINE (노란색) ---
+    for box_lines in elevator_boxes:
+        for line in box_lines:
+            msp.add_line(
+                (line.dxf.start.x, line.dxf.start.y),
+                (line.dxf.end.x, line.dxf.end.y),
+                dxfattribs={"layer": "ELEVATOR_BOX", "color": 2}
+            )
+
+    # --- 저장 ---
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    out_path = os.path.join(output_dir, f"auto_detect_final_{timestamp}.dxf")
+    doc.saveas(out_path)
+    print("[OK] 저장 완료:", out_path)
+
+
+if __name__ == "__main__":
+    main()

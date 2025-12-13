@@ -1,13 +1,14 @@
+# -*- coding: utf-8 -*-
 #내외벽 구분 없음, 에스컬레이터, 엘리베이터 등 레이어 그룹 없음
 import ezdxf
 import os
 
-input_folder = "suwon_station_output/e"
-#output_folder = "유니티/3Dmodeling/Assets/Data"
-output_folder = "suwon_station_output/e"
+input_folder = r"C:\Users\yujinjo\cad\FINAL"
+output_folder = r"C:\Users\yujinjo\cad\FINAL"
 os.makedirs(output_folder, exist_ok=True)
 
-filenames = [f for f in os.listdir(input_folder) if f.lower().endswith(".dxf")]
+# 처리할 특정 파일들
+filenames = ["auto_detect_final_B1F_12_20251212_154818.dxf"]
 
 for filename in filenames:
     dxf_path = os.path.join(input_folder, filename)
@@ -48,7 +49,7 @@ for filename in filenames:
                     stair_point.append(f"{point.x},{point.y}")
                 elif "door" in layer:
                     door_points.append(f"{point.x},{point.y}")
-                elif "A-MARKER-ELEV" in layer:
+                elif "elev" in layer:
                     elevator_points.append(f"{point.x},{point.y}")
                 elif "escalator" in layer: 
                     escalator_points.append(f"{point.x},{point.y}")
@@ -69,6 +70,6 @@ for filename in filenames:
             f.write("DOORS\n")
             f.write("\n".join(door_points) + "\n")
 
-        print(f"\n✅ {filename} 처리 완료 → {txt_name}")
+        print(f"\n[OK] {filename} 처리 완료 -> {txt_name}")
     except Exception as e:
-        print(f"❌ {filename} 처리 실패: {e}")
+        print(f"[ERROR] {filename} 처리 실패: {e}")

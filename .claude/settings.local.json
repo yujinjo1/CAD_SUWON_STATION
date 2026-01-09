@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(py:*)",
+      "Bash(findstr:*)",
+      "Bash(python dxf_modifier_debug.py:*)",
+      "Bash(python detector_final.py:*)",
+      "Bash(python -u:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
